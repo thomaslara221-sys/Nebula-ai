@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Nebula AI</string>
+    <string name="brand_subtitle">CREADO POR LINOX</string>
+    <string name="welcome_title">Hola, soy Nebula AI</string>
+    <string name="welcome_subtitle">Mi creador es Linox. Escribe un prompt o adjunta una imagen con el botón + para comenzar.</string>
+    <string name="live_status_badge">EN LÍNEA • IA ACTIVA</string>
+    <string name="error_card_title">Error de conexión IA</string>
+    <string name="sample_response_badge">RESPUESTA DE EJEMPLO • REQUIERE FIREBASE</string>
+    <string name="prompt_placeholder">Escribe tu prompt para Nebula AI...</string>
+    <string name="prompt_exhausted_placeholder">Plan gratuito semanal agotado</string>
+    <string name="cd_nebula_logo">Logo de Nebula AI</string>
+    <string name="cd_plus_menu">Adjuntar imagen o cambiar modelo</string>
+    <string name="cd_send_prompt">Enviar prompt</string>
+    <string name="cd_remove_image">Quitar imagen adjunta</string>
+    <string name="cd_quota_status">Ver cuotas semanales y planes</string>
+    <string name="cd_new_chat">Nueva conversación</string>
+    <string name="menu_title">Acciones y Modelos</string>
+    <string name="menu_attach_image">Adjuntar imagen</string>
+    <string name="menu_attach_image_desc">Seleccionar foto desde tu dispositivo</string>
+    <string name="menu_models_section">MODELO ACTIVO</string>
+    <string name="model_rhyson_name">RHYSON 3.5</string>
+    <string name="model_rhyson_desc">Equilibrado para razonamiento, código y análisis de imágenes</string>
+    <string name="model_jss_name">JSS 1.1</string>
+    <string name="model_jss_desc">Ultrarrápido y creativo para respuestas ágiles</string>
+    <string name="quota_sheet_title">Sistema de Cuotas Semanales</string>
+    <string name="quota_sheet_subtitle">Nebula AI incluye 2 claves gratuitas semanales con cambio automático cuando la primera se agota.</string>
+    <string name="slot_one_label">CLAVE GRATUITA #1</string>
+    <string name="slot_two_label">CLAVE GRATUITA #2</string>
+    <string name="status_active">ACTIVA</string>
+    <string name="status_standby">EN ESPERA</string>
+    <string name="status_exhausted">AGOTADA</string>
+    <string name="failover_switch_message">La Clave Gratuita #1 alcanzó su límite semanal. Nebula AI cambió automáticamente a la Clave Gratuita #2.</string>
+    <string name="free_plan_exhausted_title">Plan gratuito agotado</string>
+    <string name="free_plan_exhausted_message">El plan gratuito se agotó. Vuelve la próxima semana o compra un plan mejor.</string>
+    <string name="plans_section_title">PLANES NEBULA AI</string>
+    <string name="reset_demo_quota">Restablecer cuota (demo)</string>
+</resources>

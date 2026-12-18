@@ -1,0 +1,6 @@
+{
+  "name": "Nebula AI",
+  "description": "Asistente de IA cyberpunk con selector de modelos RHYSON 3.5 y JSS 1.1, adjunto de imágenes y sistema de cuotas semanales con conmutación automática.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
